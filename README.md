@@ -1,0 +1,2 @@
+# PETX — Phase 1 preview
+React/Vite frontend and Vercel same-origin gateway to the existing petx-auth Supabase function. Run npm install and npm run build; deploy via Vercel. Configure PETX_GATEWAY_SECRET only on the server, matching Supabase. Existing backend requires profile challenge plus fresh group request; group request alone is not safe account ownership proof. Live verification is not enabled or tested by this commit. No deposits, gambling, or real items. UI is a first pass; avatar, accessibility testing, lockfile, and production terms remain outstanding.
